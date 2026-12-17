@@ -1,0 +1,7 @@
+sample,condition
+IL6neg.6.r1,Control
+IL6neg.6.r2,Control
+IL6neg.6.r3,Control
+IL6pos.6.r1,IL6_Treated
+IL6pos.6.r2,IL6_Treated
+IL6pos.6.r3,IL6_Treated

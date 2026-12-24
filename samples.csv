@@ -1,0 +1,7 @@
+sample,condition,replicate
+IL6neg.6.r1,Control,r1
+IL6neg.6.r2,Control,r2
+IL6neg.6.r3,Control,r3
+IL6pos.6.r1,IL6,r1
+IL6pos.6.r2,IL6,r2
+IL6pos.6.r3,IL6,r3

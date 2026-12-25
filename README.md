@@ -37,6 +37,10 @@ Which genes and pathways change in human primary hepatocytes after
 ## How to run
 Open the notebook in Google Colab and choose Runtime > Run all.
 
+## Notes
+- `p_value` in the pathway files is already corrected for multiple testing.
+- Key genes were selected by hand from known IL-6 biology.
+
 ## Limitations
 - 3 replicates per group and one time point
 - Replicate pairing is inferred from the data; GEO does not state it
